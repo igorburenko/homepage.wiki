@@ -1,4 +1,4 @@
-** Donald Trump`s CV**
+**Donald Trump`s CV**
 
 This is my first work at [Binary Studio Academy](https://study.binary-studio.com/) Stage#2.
 
